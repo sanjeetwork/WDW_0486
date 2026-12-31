@@ -1,0 +1,133 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background: #f7f7f7;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    width: min(850px, 100%);
+    margin: 0 auto;
+}
+
+.shop-container {
+    min-height: 300px;
+    border: 1px solid #555;
+    padding: 10px;
+    background: white;
+}
+
+.shop-header {
+    background: #30343a;
+    color: white;
+    text-align: center;
+    padding: 8px 12px;
+}
+
+.shop-header h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.product-card {
+    width: 250px;
+    margin: 18px auto 4px;
+    padding: 8px;
+    background: white;
+    border: 1px solid #e2e2e2;
+}
+
+.product-image {
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f5f7f5;
+}
+
+.shirt {
+    width: 170px;
+    height: 125px;
+    fill: #397b68;
+}
+
+.product-details h2 {
+    margin: 8px 0 3px;
+    font-size: 13px;
+    color: #333;
+}
+
+.description {
+    margin: 0 0 5px;
+    color: #777;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.price {
+    margin: 5px 0 9px;
+    font-size: 11px;
+    color: #397b68;
+}
+
+.price del {
+    margin-left: 5px;
+    color: #999;
+}
+
+.cart-button {
+    width: 100%;
+    border: none;
+    border-radius: 3px;
+    padding: 7px 10px;
+    background: #1675d1;
+    color: white;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.cart-button:hover {
+    background: #105eac;
+}
+
+.outcome {
+    margin-top: 34px;
+    padding: 0 2px;
+    border-bottom: 3px solid #333;
+}
+
+.outcome h2 {
+    margin: 0 0 18px;
+    font-family: Georgia, serif;
+    font-size: 19px;
+}
+
+.outcome ul {
+    margin: 0 0 5px;
+    padding-left: 40px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 18px 10px;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .outcome ul {
+        padding-left: 25px;
+        font-size: 14px;
+    }
+}
